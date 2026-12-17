@@ -7,7 +7,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="flex flex-1 scroll-mt-14 items-center bg-[#0B253A] py-10 text-white sm:py-12"
+      className="scroll-mt-14 bg-[#0B253A] py-12 text-white sm:py-14"
     >
       <Container>
         <Reveal>

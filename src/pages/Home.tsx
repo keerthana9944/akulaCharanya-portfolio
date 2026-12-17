@@ -20,10 +20,8 @@ export function Home() {
       <SelectedWork />
       <Expertise />
       <Experience />
-      <div className="flex min-h-[calc(100svh-8.5rem)] flex-col">
-        <ResearchInterests />
-        <Contact />
-      </div>
+      <ResearchInterests />
+      <Contact />
     </>
   );
 }

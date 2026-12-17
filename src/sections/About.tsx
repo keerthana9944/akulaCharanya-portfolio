@@ -15,7 +15,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="scroll-mt-14 border-b border-slate-200/80 bg-[#FAFAF7] py-10 md:flex md:min-h-[calc(100svh-3.5rem)] md:flex-col md:justify-center"
+      className="scroll-mt-14 border-b border-slate-200/80 bg-[#FAFAF7] py-10 sm:py-12"
     >
       <Container>
         <Reveal>

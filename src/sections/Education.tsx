@@ -8,7 +8,7 @@ export function Education() {
   return (
     <section
       id="education"
-      className="scroll-mt-14 border-b border-slate-200/80 bg-white py-10 md:flex md:min-h-[calc(100svh-3.5rem)] md:flex-col md:justify-center"
+      className="scroll-mt-14 border-b border-slate-200/80 bg-white py-10 sm:py-12"
     >
       <Container>
         <Reveal>
